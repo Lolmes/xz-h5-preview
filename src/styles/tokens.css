@@ -1,0 +1,40 @@
+@font-face {
+  font-family: "Barlow Semi Condensed";
+  src: url("../assets/BarlowSemiCondensed-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-primary-6: #165dff;
+  --color-primary-1: #e8f3ff;
+  --color-primary-2: #bedaff;
+  --color-primary-3: #94bfff;
+  --color-text-1: #1d2129;
+  --color-text-2: #4e5969;
+  --color-text-3: #86909c;
+  --color-text-4: #c9cdd4;
+  --color-text-white: #ffffff;
+  --color-bg-white: #ffffff;
+  --color-fill-1: #f7f8fa;
+  --color-fill-2: #f2f3f5;
+  --color-border-1: #f2f3f5;
+  --color-border-2: #e5e6eb;
+  --color-success-6: #00b42a;
+  --color-success-1: #e8ffea;
+  --color-warning-6: #ff7d00;
+  --color-warning-1: #fff7e8;
+  --color-danger-6: #f53f3f;
+  --color-danger-1: #ffece8;
+  --color-shadow: rgba(29, 33, 41, 0.08);
+  --color-mask: rgba(29, 33, 41, 0.45);
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  --font-num: "Barlow Semi Condensed", "DIN Alternate", "PingFang SC", sans-serif;
+  --sidebar-width: 200px;
+  --topbar-height: 56px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --shadow-card: 0 1px 4px rgba(29, 33, 41, 0.08);
+  --shadow-drawer: -4px 0 24px rgba(0, 0, 0, 0.12);
+}

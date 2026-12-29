@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="118" height="60" viewBox="0 0 118 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="MicroSparkline">
+<path id="Vector" d="M4 46C18 42 24 34 36 36C48 38 54 24 68 26C82 28 92 14 112 10V56H4V46Z" fill="url(#paint0_linear_0_543)"/>
+<path id="Vector_2" d="M4 46C18 42 24 34 36 36C48 38 54 24 68 26C82 28 92 14 112 10" stroke-width="2" stroke-linecap="round" stroke="#165DFF"/>
+<path id="Vector_3" d="M112 13.5C113.933 13.5 115.5 11.933 115.5 10C115.5 8.067 113.933 6.5 112 6.5C110.067 6.5 108.5 8.067 108.5 10C108.5 11.933 110.067 13.5 112 13.5Z" fill="#165DFF" stroke-width="1.5" stroke="white"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_543" x1="4" y1="10" x2="4" y2="56" gradientUnits="userSpaceOnUse">
+<stop stop-color="#165DFF" stop-opacity="0.22"/>
+<stop offset="1" stop-color="#165DFF" stop-opacity="0.01"/>
+</linearGradient>
+</defs>
+</svg>
